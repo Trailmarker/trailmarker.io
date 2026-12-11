@@ -1,0 +1,4 @@
+Contact: mailto:info@trailmarker.io
+Expires: 2027-06-09T12:01:19Z
+Canonical: https://trailmarker.io/.well-known/security.txt
+Preferred-Languages: en
